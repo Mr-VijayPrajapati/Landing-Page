@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        html,body{
+            width: 100%;
+            height: 100%;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+
+        }
+        main{
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        nav{
+            width: 100%;
+            height: 80px;
+            /* background-color: crimson; */
+            display: flex;
+            gap: 15em;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 3vw;
+            box-sizing: border-box;
+            border-bottom: 2px solid #dadada;
+        }
+        #logo{
+            font-size: 20px;
+            font: bold;
+            font-weight: 900;
+
+        }
+        #Section{
+             display: flex;
+             align-items: center;
+             justify-content: center;
+             gap: 3rem;
+            
+           
+        }
+        nav a{
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3vw;
+            right: 30px;
+             text-decoration: none;
+            color:black ;
+            font: bold;
+            font-weight: 900;
+        }
+
+    
+          #containner{
+            height:calc(100% - 90px);
+            width: 100%;
+
+            position: relative;
+            display: flex;
+        }
+        .Left{
+            position: relative;
+
+            width: 50%;
+            height: 100%;
+            padding: 2vw 4vw ;
+
+        }
+
+        .Left h1{
+            font-size: 4vw;
+            line-height: 4.4vw;
+        
+        }
+        .Left h1 span{
+            color:lightseagreen;
+        }
+        .Left p{
+            font-size: 1vw;
+            padding: 1vw .4vw;
+            margin-top: .5vw;
+
+        }
+     #containner button{
+            font-size: 1.5vw;
+            padding: 1vw 1.9vw;
+            margin-top: 1vw;
+            border: none;
+            border-radius: 5px;
+            font-weight: 700;
+            background-color: #FF7560;
+            color: #fff;;
+        }
+        nav   button{
+            font-size: 1vw;
+            padding: 0.7vw 1vw;
+      
+            border: none;
+            border-radius: 5px;
+            font-weight: 700;
+            background-color: #FF7560;
+            color: #fff;;
+        }
+        .Right{
+            position: relative;
+
+              width: 50%;
+            height: 100%;
+          }
+       .Right img{
+        height: 100%;
+         width: 100%;
+
+       }
+       
+        @media (max-width:600px) {
+              nav{
+            gap: 3em;
+            padding: 0 4vw;   
+
+            align-items: center;
+            height: 50px;
+            color:black 
+              }
+                 #Section{
+                    font-size: 15px;
+                    display: flex;
+                         gap: 0.5rem;
+                 }
+                 
+                    html, body {
+        width: 100%;
+        overflow-x: hidden;
+                    }
+                 
+                   #containner{
+                    display: flex;
+            height:calc(100% - 70px);  
+            flex-direction: column;
+            width: 100%;
+                   }  
+                   .Left{
+                    width: 100%;
+                    height: 50%;
+              
+                   }
+                   .Left h1{
+                    font-size: 9vw;
+                    margin-top: 2px;
+                     padding: 0.5vw 1.6vw;
+                      line-height: 1.2; 
+                     word-wrap: break-word;
+                
+                   }
+                   .Left p{
+                    font-size: 3vw;
+                    padding: 1vw 3vw;
+                        line-height: 1.5;
+                   }
+     #containner button{
+        margin-top: 4vw;
+                     font-size: 4vw;
+                     padding: 2vw 4vw;
+                     
+
+                   }
+                   .Right{
+                    width: 100%;
+                    height: 50%;
+                  }
+                  .Right img{
+                    width: 100%;    
+                    object-fit: cover;
+                  }
+                   nav   button{
+            font-size: 3vw;
+            padding: 0.7vw 1vw;
+      
+            border: none;
+            border-radius: 5px;
+            font-weight: 700;
+            background-color: #FF7560;
+            color: #fff;;
+        }
+           #Section{
+                    font-size: 16px;
+                    display: flex;
+                         gap: .6rem;
+                 }
+                }
+    </style> 
+</head>
+<body>
+<main>
+    <nav>
+        <div id="logo">Logo</div>
+        <div id="Section">
+            <a href="">Stores</a>
+            <a href="">Career</a>
+            <a href="">Blog</a>
+            <a href="">Account</a>
+            <button>Sign In</button>
+        </div>
+    </nav>
+    <div id="containner">
+        <div class="Left">
+            <h1>Learn from the <span>Coolest</span> coding platform of India</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum earum nobis mollitia tempore accusantium quae facere id facilis debitis officia.</p>
+            <button>Explore Now</button>
+        </div>
+        <div class="Right">
+            <img src="./boy.jpg" alt="">
+        </div>
+    </div>
+</main>
+</body>
+</html>  
